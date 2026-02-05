@@ -2,9 +2,7 @@
 Cách lấy code + chạy lần đầu (chỉ làm 1 lần):
 
 1. Clone repo:
-   git clone https://github.com/anhnthe186740/G2_MoneyTracker_app.git
-   cd G2_MoneyTracker_app
-
+   git clone
 2. Chuyển sang nhánh develop (quan trọng!):
    git checkout develop
    git pull origin develop
